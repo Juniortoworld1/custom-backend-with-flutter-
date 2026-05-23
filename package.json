@@ -1,0 +1,28 @@
+{
+  "name": "project_01_with_own_backend",
+  "version": "1.0.0",
+  "description": "first ",
+  "homepage": "https://github.com/Juniortoworld1/custom-backend-with-flutter-#readme",
+  "bugs": {
+    "url": "https://github.com/Juniortoworld1/custom-backend-with-flutter-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Juniortoworld1/custom-backend-with-flutter-.git"
+  },
+  "license": "ISC",
+  "author": "soyeb",
+  "type": "commonjs",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
